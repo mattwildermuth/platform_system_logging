@@ -227,6 +227,7 @@ rust_bindgen {
     ],
     vendor_available: true,
     product_available: true,
+    recovery_available: true,
 }
 
 rust_test {
